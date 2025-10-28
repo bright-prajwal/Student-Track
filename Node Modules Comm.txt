@@ -1,0 +1,14 @@
+// node 
+npm init -y
+
+npm install express mysql dotenv cors body-parser bcrypt
+
+npm install nodemon --save-dev
+
+
+// react
+npm init -y
+
+npm install axios react-router-dom
+
+npm install react-router-dom
